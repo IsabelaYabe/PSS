@@ -1,0 +1,4 @@
+scope,split,n_records,simple_percentile_cutoff,complex_percentile_cutoff,n_simple,n_intermediate,n_complex,simple_max_score,simple_boundary_sentence,complex_min_score,complex_boundary_sentence
+split,train,153278,0.300000,0.700000,45983,61311,45984,0.295504,"Nossa, isso é engraçado.",0.460819,"Criatura nervosa e frágil, padecia só com a idéia de que o marido tivesse de viver em contato com enfermidades humanas, mas não ousou opor-se-lhe, e curvou a cabeça."
+split,validation,19158,0.300000,0.700000,5747,7663,5748,0.291586,Eu sou o filho de Avatar Aang.,0.458365,"Uma noite reparou ele que era objeto da preferência de Hortênsia, e desta circunstância, que lhe lisonjeou o amor-próprio, começou-lhe o amor."
+split,test,19162,0.300000,0.700000,5748,7665,5749,0.295158,— Não é; mas enfim eu não quero que Adelaide se case.,0.460955,é um animal lindíssimo.

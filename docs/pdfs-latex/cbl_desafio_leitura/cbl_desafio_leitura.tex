@@ -1,0 +1,448 @@
+\begin{filecontents*}{refs.bib}
+@manual{apple_cbl_guide,
+  title        = {Challenge Based Learning: A Classroom Guide},
+  organization = {Apple Inc.},
+  year         = {2010},
+  note         = {Material de referência sobre Challenge Based Learning}
+}
+
+@online{readingrockets_simple_view,
+  title        = {The Simple View of Reading},
+  organization = {Reading Rockets},
+  url          = {https://www.readingrockets.org/topics/about-reading/articles/simple-view-reading},
+  urldate      = {2026-04-25}
+}
+
+@article{specia_text_simplification,
+  title        = {Text Simplification: A Comprehensive Survey},
+  author       = {Specia, Lucia and Jauhar, Sujay Kumar},
+  journal      = {Computational Linguistics},
+  volume       = {45},
+  number       = {3},
+  pages        = {555--593},
+  year         = {2019}
+}
+
+@inproceedings{paetzold_lexical_complexity,
+  title        = {Lexical Complexity Prediction with Neural Networks},
+  author       = {Paetzold, Gustavo and Specia, Lucia},
+  booktitle    = {Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing},
+  pages        = {1727--1736},
+  year         = {2016}
+}
+\end{filecontents*}
+
+\documentclass[12pt,a4paper]{article}
+
+% ------------------------------------------------------------
+% Idioma, fonte e layout
+% ------------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{geometry}
+\geometry{a4paper, margin=2.5cm}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{parskip}
+\usepackage{pdflscape}
+
+% ------------------------------------------------------------
+% Tabelas, figuras e cores (Carregado cedo para evitar Option Clash)
+% ------------------------------------------------------------
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+
+% ------------------------------------------------------------
+% Cores do template
+% ------------------------------------------------------------
+\definecolor{cblOrange}{HTML}{E94E1B}
+\definecolor{cblGreen}{HTML}{9DBB2E}
+\definecolor{cblBlue}{HTML}{149CA0}
+\definecolor{lightGray}{HTML}{F5F5F5}
+\definecolor{darkGray}{HTML}{333333}
+\definecolor{cblMustard}{HTML}{D4A017}
+\definecolor{cblDarkBlue}{HTML}{1F6F8B} % Renomeado para evitar duplicidade
+
+% ------------------------------------------------------------
+% Pacotes de escrita acadêmica e caixas
+% ------------------------------------------------------------
+\usepackage{csquotes}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=blue
+}
+\usepackage[backend=biber,style=abnt,language=brazil]{biblatex}
+\addbibresource{refs.bib}
+
+\usepackage[most]{tcolorbox}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+% ------------------------------------------------------------
+% Comandos auxiliares
+% ------------------------------------------------------------
+\newcommand{\placeholder}[1]{\textcolor{gray}{\textit{#1}}}
+\newcommand{\field}[2]{\textbf{#1:} #2}
+\newcommand{\gap}{\vspace{0.45cm}}
+
+\newtcolorbox{engagebox}[1]{
+  enhanced,
+  breakable,
+  colback=cblGreen!7,
+  colframe=cblGreen!70!black,
+  title=\textbf{#1},
+  fonttitle=\bfseries,
+  arc=2mm,
+  boxrule=0.7pt
+}
+
+\newtcolorbox{investigatebox}[1]{
+  enhanced,
+  breakable,
+  colback=cblMustard!10,
+  colframe=cblMustard!80!black,
+  title=\textbf{#1},
+  fonttitle=\bfseries,
+  arc=2mm,
+  boxrule=0.7pt
+}
+
+\newtcolorbox{actbox}[1]{
+  enhanced,
+  breakable,
+  colback=cblBlue!7,
+  colframe=cblBlue!80!black,  
+  title=\textbf{#1},
+  fonttitle=\bfseries,
+  arc=2mm,
+  boxrule=0.7pt
+}
+
+\newtcolorbox{answerbox}[1]{
+  enhanced,
+  breakable,
+  colback=lightGray,
+  colframe=darkGray!60,
+  title=\textbf{#1},
+  arc=2mm,
+  boxrule=0.6pt
+}
+
+\titleformat{\section}{\Large\bfseries\color{darkGray}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries\color{darkGray}}{\thesubsection}{0.6em}{}
+
+% ------------------------------------------------------------
+% Dados do projeto
+% ------------------------------------------------------------
+\newcommand{\ProjectTitle}{Accessible Reading Support}
+\newcommand{\CourseName}{Projeto de Sistemas de Software}
+\newcommand{\Institution}{PUC-Rio}
+\newcommand{\ProfessorNames}{Andrew Diniz da Costa e Carlos J. P. Lucena}
+\newcommand{\DeliveryDate}{\today}
+
+\begin{document}
+
+% ------------------------------------------------------------
+% Capa
+% ------------------------------------------------------------
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+
+    {\Large \Institution \par}
+    \vspace{0.5cm}
+    {\large \CourseName \par}
+
+    \vspace{2.5cm}
+    {\Huge\bfseries \ProjectTitle \par}
+    \vspace{0.5cm}
+    {\Large Documento CBL-SE Canvas \par}
+
+    \vspace{4cm}
+        \field{Integrantes}{Carolina Santos e Isabela Yabe}\\[0.2cm]
+        \field{Professores}{\ProfessorNames}\\[0.2cm]
+        \field{Data}{\DeliveryDate}
+    \vfill
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+% ------------------------------------------------------------
+% 1. Visão geral
+% ------------------------------------------------------------
+\section{Introdução}
+LIA — Leitura Inteligente Acessível
+
+Este projeto parte da necessidade de tornar a leitura mais acessível para pessoas com dificuldades de compreensão textual. Muitos leitores conseguem decodificar palavras, mas encontram barreiras ao interpretar textos complexos, seja por vocabulário difícil, frases longas, conceitos abstratos ou excesso de informação.
+
+A partir da metodologia de Challenge Based Learning, o projeto organiza-se em torno da seguinte questão essencial: como podemos tornar textos mais acessíveis para leitores com dificuldades de compreensão, preservando o significado original? Essa pergunta orienta o desenvolvimento de uma solução voltada ao apoio localizado durante a leitura, permitindo que o usuário selecione palavras, frases ou trechos e receba auxílio conforme sua necessidade.
+
+Assim, o desafio proposto é desenvolver uma ferramenta baseada em inteligência artificial capaz de apoiar a compreensão textual por meio da simplificação de trechos, explicação de palavras complexas e contextualização de conceitos difíceis, mantendo o sentido original do texto. O objetivo não é substituir o esforço interpretativo do leitor, mas oferecer suporte para que ele compreenda melhor o conteúdo com mais autonomia.
+
+\section{Engage}
+
+\begin{engagebox}{Strengths da equipe}
+\begin{itemize}[leftmargin=*]
+  \item Interesse em linguística e processamento de linguagem natural;
+  \item Experiência prática com leitura e análise textual através de clube do livro;
+  \item Conhecimento técnico em LLMs e frameworks de IA;
+  \item Compreensão das dificuldades de leitura por experiência pessoal.
+\end{itemize}
+\end{engagebox}
+
+\begin{engagebox}{Weaknesses da equipe}
+\begin{itemize}[leftmargin=*]
+  \item Não temos experiência na área de saúde; 
+  \item Não temos experiência em sumarização e simplificação textual;
+  \item Não temos contato com dislexos
+\end{itemize}
+\end{engagebox}
+
+\begin{engagebox}{Big Idea}
+Acessibilidade: Dificuldades com leitura.
+\end{engagebox}
+
+\begin{engagebox}{Essential Question}
+Como podemos tornar a leitura mais acessível para diferentes tipos de dificuldade?
+\end{engagebox}
+
+\begin{engagebox}{Challenge}
+Desenvolver uma solução para adaptação de textos complexos, preservando seu significado.
+\end{engagebox}
+
+% ------------------------------------------------------------
+% 3. Investigate
+% ------------------------------------------------------------
+\section{Investigate}
+
+\subsection{Problems/Opportunities}
+
+\begin{investigatebox}{Problemas e oportunidades}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Problema 1:} Leitores com baixa compreensão textual possuem dificuldades em textos longos, técnicos ou com vocabulário complexo.
+    \item \textbf{Problema 2:} Como garantir a preservação da mensagem passada pelo autor no processo de simplificação.
+    \item \textbf{Problema 3:} Como validar, metodologicamente a solução, avaliando sua eficácia para o público alvo.
+    \item \textbf{Problema 4:} Como realizar um mapeamento e segmentação textual correta para cada tipo de dificuldade apresentada por diferentes paradigmas linguísticos.
+    \item \textbf{Oportunidade 1:} Tornar leituras complexas mais convidativas a um público mais abrangente.
+    \item \textbf{Oportunidade 2:} Métricas de legibilidade e avaliação semântica podem auxiliar na avaliação das adaptações textuais produzidas.
+    \item \textbf{Oportunidade 3:} Expandir o framework para a área de educação focado em pessoas com diferentes graus de literacia.
+\end{itemize}
+\end{investigatebox}
+
+\subsection{Main Benchmark}
+
+\begin{investigatebox}{Benchmarks e soluções relacionadas}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Read\&Write:} Ferramenta para aumentar confiança na leitura e escrita. Funcionalidades: significado de palavras via dicionários de imagens e significados, escutar as palavras, documentos sendo lidos em voz alta, com opção de tradução e contraste de cores.
+    \item \textbf{Kindle:} Leitor de e-book. Funcionalidades: significado de palavras via dicionário integrado, acesso à Wikipédia, ajuste de tipografia.
+    \item \textbf{LAE-LS (LLM-Enhanced Adversarial Editing System for Lexical Simplification):} Sistema acadêmico que combina treinamento adversarial com supervisão fraca via LLM para identificar e substituir palavras complexas. 
+    \item \textbf{SIMPLIFICA:} Framework de simplificação textual para português brasileiro
+  \end{itemize}
+\end{investigatebox}
+
+\subsection{Critical Success Factors}
+
+\begin{investigatebox}{Fatores críticos de sucesso}
+\begin{itemize}[leftmargin=*]
+    \item Preservar o significado original do texto.
+    \item Reduzir a complexidade lexical e sintática quando necessário.
+    \item Explicar palavras e conceitos difíceis de forma contextualizada.
+    \item Permitir customização conforme perfil do leitor.
+\end{itemize}
+\end{investigatebox}
+
+\subsection{Stakeholders}
+
+\begin{investigatebox}{Partes interessadas}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{0.28\textwidth} X}
+\toprule
+Stakeholder & Interesse no projeto \\
+\midrule
+Leitores com dificuldades de leitura & Acesso a textos mais claros, com menor esforço de compreensão. \\
+Professores e tutores & Recurso para adaptar materiais e acompanhar dificuldades dos alunos. \\
+Pessoas com dislexia & Suporte para superar dificuldades de leitura e interpretação. \\
+\bottomrule
+\end{tabularx}
+\end{investigatebox}
+
+\begin{landscape}
+\subsection{Guiding Questions, Activities, Resources and Results}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.25\linewidth} >{\raggedright\arraybackslash}p{0.25\linewidth} >{\raggedright\arraybackslash}p{0.25\linewidth} >{\raggedright\arraybackslash}p{0.20\linewidth}}
+\caption{Matriz de investigação do desafio.}\label{tab:matriz_investigacao}\\
+\toprule
+\textbf{Guiding Question} & \textbf{Guiding Activities} & \textbf{Guiding Resources} & \textbf{Results} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Guiding Question} & \textbf{Guiding Activities} & \textbf{Guiding Resources} & \textbf{Results} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\textit{Continua na próxima página}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+
+O que caracteriza dificuldade de leitura e dificuldade de compreensão textual? & Revisar literatura sobre leitura, dislexia, legibilidade e compreensão. & \url{https://www.ims.uni-stuttgart.de/documents/team/alt-nicht-mehr-da/bottsn/Publicat/w4a2013.pdf}, \url{https://aclanthology.org/2021.semeval-1.1/}, \url{https://aclanthology.org/2024.findings-acl.895/} & Vocabulário complexo ou técnico, frases longas e estruturas sintáticas complexas aumentam a dificuldade para leitores com baixa literacia. \\
+\addlinespace
+Como medir legibilidade em português? & Buscar métricas e ferramentas de legibilidade. & \url{https://aclanthology.org/N10-2011/}, \url{https://aclanthology.org/W09-2105/}, \url{https://sites.icmc.usp.br/taspardo/DocEng2008-AluisioEtAl.pdf}, \url{https://aclanthology.org/W10-1607/}, \url{https://aclanthology.org/2020.coling-main.512/}, \url{https://www.inf.pucrs.br/~propor2010/proceedings/demos/ScartonAluisio.pdf}  & Flesch (PT-BR) scores \\
+\addlinespace
+Como avaliar se uma simplificação preserva o significado original? & Comparar métricas semânticas, avaliação humana e critérios qualitativos. & \url{https://repositorio.usp.br/directbitstream/73fba911-601e-4040-bda6-f17c07aad52b/906089.pdf}, \url{https://sites.icmc.usp.br/taspardo/DocEng2008-AluisioEtAl.pdf}, \url{https://aclanthology.org/C10-1152/} & Similaridade dos cossenos; Avaliação humana; Modelo de inferência. \\
+\addlinespace
+Quais funcionalidades são indispensáveis para apoiar a leitura? & Analisar usuários, cenários de uso e benchmarks. & \url{https://www.ims.uni-stuttgart.de/documents/team/alt-nicht-mehr-da/bottsn/Publicat/w4a2013.pdf}, \url{https://aclanthology.org/2021.emnlp-main.834/}, \url{https://arxiv.org/abs/2201.03445} & Simplificação de texto; explicação contextual de palavras difíceis; cálculo de legibilidade (Flesch PT-BR) do texto original e do adaptado. \\
+\addlinespace
+Quais partes da solução precisam ser customizáveis? & Identificar variações de perfil, domínio textual e nível de suporte. & \url{https://aclanthology.org/2024.lrec-main.102/}, \url{https://www.scielo.br/j/ptp/a/9KbPYYxrHnY9p6LtkLXNpBj/?lang=pt}, \url{https://aclanthology.org/C18-1034/}  & Nível de simplificação; perfil do leitor; estratégia de formatação; estratégia de extração de texto; estratégia de cálculo de complexidade. \\
+\addlinespace
+Como adaptar os padrões de design vistos em aula para Python ? & Identificar aplicabilidade e formas de aplicação de padrões aplicados a realidade de linguagens não orientadas a objeto. & \url{https://python-patterns.guide/}, \url{https://www.geeksforgeeks.org/system-design/software-design-patterns/}, \url{https://refactoring.guru/design-patterns/python}  & Os padrões de design clássicos (GoF) devem ser adaptados para a realidade multiparadigma do Python. Em vez de estruturas rígidas com excesso de classes e interfaces, aproveita-se o fato de funções serem objetos de primeira classe e o suporte a duck typing. Padrões como Strategy podem ser simplificados passando funções ou callables diretamente como argumentos (ex: diferentes estratégias de CWI), reduzindo o boilerplate e evitando o uso excessivo de herança, mantendo o código limpo, modular e de fácil manutenção'. \\
+\end{longtable}
+\end{landscape}
+
+% ------------------------------------------------------------
+% 4. Act - Requirements Identification
+% ------------------------------------------------------------
+\section{Act: Requirements Identification}
+
+\subsection{Value Proposition}
+
+\begin{actbox}{Proposta de valor}
+Incentivar o maior aproveitamento da leitura, de forma a estimulá-la através da acessibilidade. Ainda, diminuir a apreensão/ansiedade gerada pela dificuldade na leitura.
+\end{actbox}
+
+\subsection{Design Rules}
+
+\begin{actbox}{Regras de design}
+  A tipografia e estilização será modular e adaptável para cada caso utilizando guidelines já estabelecidas.
+\end{actbox}
+
+\subsection{Platform/Technologies}
+
+\begin{actbox}{Plataforma e tecnologias}
+\begin{itemize}[leftmargin=*]
+  \item Python como linguagem de programação base.
+  \item Ferramentas para python Spacy, NLTK, Torch, Hugging Face.
+\end{itemize}
+\end{actbox}
+
+\subsection{Functional Requirements}
+\begin{longtable}{p{0.15\linewidth} p{0.80\linewidth}}
+\caption{Requisitos funcionais iniciais.}\label{tab:requisitos_funcionais}\\
+\toprule
+\textbf{ID} & \textbf{Descrição}  \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Descrição} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+RF01 & Segmentação correta do texto em artefatos de trabalho: capítulos, parágrafos, frases, palavras, conceitos e contexto histórico. \\
+RF02 & Segmentação de significados. \\
+RF03 & Identificação de palavras complexas com métricas como o CWI (Complex Word Identification).  \\
+RF04 & Análise de frequência e características linguísticas em corpora de português estabelecidos. \\
+RF05 & Reescrita consistente de trechos mantendo a coesão e o significado.\\
+RF06 & Formatação textual adaptação adequada.  \\
+\end{longtable}
+
+\subsection{Prototype Test Strategy}
+
+\begin{actbox}{Estratégia de teste do protótipo}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Teste 1:} Avaliação interna com textos curtos, médios e técnicos.
+    \item \textbf{Teste 2:} Análise da qualidade e eficácia da simplificação avaliando o texto original e o simplificado.
+    \item \textbf{Teste 3:} Utilização de benchmarks estabelecidos pelo mercado (i.e Flesch-Kinkaid).
+\end{itemize}
+\end{actbox}
+
+% ------------------------------------------------------------
+% 5. Act - Development Approach
+% ------------------------------------------------------------
+\section{Act: Development Approach}
+Após a fase de investigação, onde foram mapeados os principais benchmarks do mercado (como o Read\&Write e o Kindle), as métricas de legibilidade (Flesch PT-BR) e as dores dos leitores com baixa literacia ou dislexia, já tinhamos dados o suficientes para inicialização do processo de ação. 
+
+Dessa forma tornamos o conhecimento adquirido em uma solução concreta e delineamos o minimo viável. A partir dos fatores críticos de sucesso identificados, as regras de design e tecnologias fundamentais, seguidas pelo mapeamento detalhado dos requisitos funcionais e da estratégia de testes para validação do protótipo com o público-alvo.
+
+\subsection{Indicators}
+
+\begin{actbox}{Indicadores}
+\begin{itemize}[leftmargin=*]
+    \item Similaridade semântica entre texto original e texto adaptado.
+    \item Adequação do nível de legibilidade do texto adaptado ao perfil do leitor.
+    \item Quantidade e qualidade de conceitos explicados.
+    \item Número de bugs ou inconsistências por ciclo de prototipação.
+    \item Teste de usabilidade.
+\end{itemize}
+\end{actbox}
+
+\subsection{Refinement Strategy}
+
+\begin{actbox}{Estratégia de refinamento}
+A equipe utilizará GitHub Issues com labels específicos (bug, melhoria, requisito, acessibilidade, avaliação, alta-prioridade) para registrar problemas e sugestões. Definição em grupo dos KPIs para estratégia de solução de bugs. Segmentação de bugs no Trello com descrição do problema e distribuição de tarefas de acordo com o modelo Scrum.
+\end{actbox}
+
+\subsection{Design Patterns}
+
+\begin{actbox}{Padrões de projeto previstos}
+\begin{itemize}[leftmargin=*]
+  \item Strategy para diferentes estratégias de CWI, cálculo de complexidade, geração por LLM. (CWImodelLabeler,  CWIMetricLabeler, ComplexityScorer, ContextualGenerator, )
+  \item Template Method nos passos para extrair sentenças. (PDFSentenceExtractor)
+  \item Data Transfer Object (DTO) para transportar dados entre camadas. (SentenceResult, FormattedTextChunk)
+\end{itemize}
+\end{actbox}
+
+\subsection{Development Rules}
+
+\begin{actbox}{Regras de desenvolvimento}
+\begin{itemize}[leftmargin=*]
+  \item Camel Case em classes e Snake Case para métodos e funções.
+  \item Google-style docstring
+  \item Desenvolvimento ágil com o framework de scrum no Trello
+  \item Utilização do padrão Conventional Commits Strategy (\url{https://www.conventionalcommits.org/en/v1.0.0/}) no repositório Git
+\end{itemize}
+\end{actbox}
+
+\subsection{Test Strategy}
+
+\begin{actbox}{Estratégia geral de testes}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Testes unitários:} Validar funções de pré-processamento, métricas e regras de domínio.
+    \item \textbf{Testes de avaliação textual:} Verificar legibilidade, similaridade semântica e consistência das explicações.
+    \item \textbf{Testes com usuários:} Avaliar compreensão, esforço percebido e satisfação.
+    \item \textbf{Testes de integração:} Avaliar fluxo de integração dos módulos do framework.
+\end{itemize}
+\end{actbox}
+
+% ------------------------------------------------------------
+% 6. Protótipo e diagramas
+% ------------------------------------------------------------
+\section{Protótipo e diagramas}
+
+\subsection{Protótipo}
+
+\begin{answerbox}{Descrição do protótipo}
+O protótipo inicial será um framework para adaptação de PDFs para dislexia. Funcionalidades demonstráveis incluem: extração de texto do PDF, simplificação básica e explicação de palavras classificadas como dificeis. O fluxo principal permite ao usuário inserir um arquivo pdf na pasta pdf_source e receber sua adaptação na pasta pdf_output. 
+\end{answerbox}
+
+\textbf{Link para teste do protótipo:} \url{https://www.figma.com/proto/QRPpXx4kBBiZfY8vWUEHdv/MATERIA-ANDR?node-id=8-38&p=f&t=5kZ2gCwFawEkEx4V-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A38}
+
+% ------------------------------------------------------------
+% Referências
+% ------------------------------------------------------------
+\newpage
+\printbibliography
+
+\end{document}

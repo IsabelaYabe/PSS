@@ -1,0 +1,203 @@
+sentence,source,source_type,document_id,corpus,split,score,percentile,rank,label,reader_profile,content_density,lexical_rarity_brwac,portuguese_flesch,simple_word_ratio
+"Mas, crescendo a ausência, cresceu o mal, e enfim resolvi tornar lá uma noite.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.313467,0.445545,90,intermediate,dyslexia_support,0.600000,0.676808,0.164464,0.000000
+É sobre a minha família.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.121628,0.044554,9,simple,dyslexia_support,0.083333,0.625477,0.085200,0.000000
+Caixa de chapéu?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.276389,0.381188,77,intermediate,dyslexia_support,0.666667,0.763890,0.000000,0.000000
+"E choviam almanaques, muitos deles entremeados e adornados de figuras, de versos, de contos, de anedotas, de mil coisas recreativas.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.487638,0.673267,136,intermediate,dyslexia_support,0.370370,0.831073,0.533550,0.400000
+Eu tenho uma idéia!,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.170809,0.118812,24,simple,dyslexia_support,0.333333,0.577088,0.032750,0.000000
+O que é o dia de Ação de Graças sem molho de amoras?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.174011,0.128713,26,simple,dyslexia_support,0.208333,0.715105,0.000000,0.200000
+"Galera, escolhi mal os passageiros.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.714941,0.945545,191,complex,dyslexia_support,1.000000,0.778212,0.592800,0.500000
+Como faz aquilo?,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.341895,0.480198,97,intermediate,dyslexia_support,0.666667,0.482553,0.234100,0.000000
+Nada pode salvá-lo agora.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.703126,0.930693,188,complex,dyslexia_support,1.000000,0.695596,0.667250,0.333333
+Humanos na plateia...,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.574385,0.792079,160,complex,dyslexia_support,0.666667,0.807446,0.234100,1.000000
+"Com o tempo, adquiriu certa autoridade na família, certa audiência, ao menos; não abusava, e sabia opinar obedecendo.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.510073,0.693069,140,intermediate,dyslexia_support,0.523810,0.674080,0.668350,0.090909
+— Vai; é também convite de meu sogro.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.147918,0.074257,15,simple,dyslexia_support,0.250000,0.729177,0.000000,0.000000
+Entrou com um rolo de papel na mão.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.227149,0.217822,44,simple,dyslexia_support,0.333333,0.771493,0.000000,0.250000
+"Não é tão fácil assim, cara.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.359306,0.504950,102,intermediate,dyslexia_support,1.000000,0.593056,0.000000,0.000000
+"Mas Mutano, pelo bem de Cyborg... por favor não toque em nada.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.273469,0.351485,71,intermediate,dyslexia_support,0.333333,0.734686,0.000000,0.500000
+É meu amigo agora e não me persuadirá.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.286801,0.400990,81,intermediate,dyslexia_support,0.333333,0.651607,0.179100,0.250000
+Que cara inacreditável!,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.777130,0.965347,195,complex,dyslexia_support,0.666667,0.771297,1.000000,0.500000
+Que nome encantador.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.581343,0.811881,164,complex,dyslexia_support,0.666667,0.749026,0.516100,0.500000
+"A mulher de Valadares sorriu maliciosamente; o marido, por imitação, sorriu também.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.623794,0.871287,176,complex,dyslexia_support,0.666667,0.776144,0.677950,0.375000
+"Mas, Jo, porque motivo você não ficou na Tardis?",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.280850,0.391089,79,intermediate,dyslexia_support,0.416667,0.706504,0.013000,0.400000
+"A face, de um moreno-pêssego, tinha a mesma imperceptível penugem da fruta de que tirava a cor; naquela ocasião tingiam-na uns longes cor-de-rosa, a princípio mais rubros, natural efeito do abalo.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.569860,0.777228,157,complex,dyslexia_support,0.527778,0.759415,0.654752,0.368421
+"Chegamos a ficar por algum tempo, — não posso dizer quanto, — inteiramente calados.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.572319,0.782178,158,complex,dyslexia_support,1.000000,0.635168,0.466450,0.111111
+"Sabia que, pra ter a consciência tranquila, teria que pôr as cartas na mesa.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.228514,0.227723,46,simple,dyslexia_support,0.333333,0.713707,0.000000,0.285714
+"Este já é o segundo, e ainda não conseguimos que ele ande.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.201824,0.178218,36,simple,dyslexia_support,0.333333,0.562442,0.113950,0.000000
+"— Não, Bentinho, ou conte o resto, para que eu me defenda, se você acha que tenho defesa, ou peço-lhe desde já a nossa separação: não posso mais!",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.331546,0.465347,94,intermediate,dyslexia_support,0.358974,0.633638,0.258367,0.285714
+"Não há dúvida, amo-as; estremeço-as do mesmo modo.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.624703,0.876238,177,complex,dyslexia_support,1.000000,0.690201,0.496350,0.285714
+III Seixas não fora sempre combatido da fortuna.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.565618,0.767327,155,complex,dyslexia_support,1.000000,0.659641,0.284850,0.428571
+— Que te parece?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.112340,0.024752,5,simple,dyslexia_support,0.166667,0.623399,0.000000,0.000000
+Mas também um Edo Tensei.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.366308,0.514851,104,intermediate,dyslexia_support,0.500000,0.829746,0.000000,0.666667
+A causa podia ser que as duas índoles se ajustassem melhor que entre Flora e D.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.256804,0.301980,61,intermediate,dyslexia_support,0.380952,0.729981,0.048800,0.250000
+"É verdade Está é minha filha, Kate Como vai?",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.290096,0.420792,85,intermediate,dyslexia_support,0.266667,0.672956,0.107000,0.500000
+Se um cavaleiro perder qualquer obstáculo... eles serão desclassificados.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.603138,0.846535,171,complex,dyslexia_support,0.266667,0.795385,0.859000,0.500000
+Eles certamente são uma espécie engenhosa.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.576640,0.806931,163,complex,dyslexia_support,0.333333,0.785535,0.828550,0.333333
+Aqui é a nave Lanterna Verde Interceptor.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.567487,0.772277,156,complex,dyslexia_support,0.833333,0.792645,0.395557,0.400000
+"Fuja, seu covarde!",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.582867,0.816832,165,complex,dyslexia_support,0.666667,0.892273,0.234100,1.000000
+"Foram tarefas que só podiam ser realizadas por alguém com força sobre-humana, como enfrentar uma serpente de várias cabeças.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.393556,0.539604,109,intermediate,dyslexia_support,0.300000,0.693026,0.530079,0.111111
+"— Desculpe, não posso.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.520630,0.717822,145,complex,dyslexia_support,1.000000,0.603231,0.234100,0.333333
+Quis supor que era uma aliciação de grandeza para torná-la sua amante; mas excluiu tal intenção por demasiado vaidosa.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.511673,0.702970,142,complex,dyslexia_support,0.370370,0.863412,0.485553,0.600000
+"Recuei duas vezes, mas era preciso e entrei; ainda assim, não cheguei logo à cama.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.407988,0.564356,114,intermediate,dyslexia_support,0.833333,0.658676,0.130300,0.200000
+Para mim ninguém abre a porta.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.116401,0.039604,8,simple,dyslexia_support,0.166667,0.664011,0.000000,0.000000
+Estava sinceramente irritada.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.784395,0.970297,196,complex,dyslexia_support,0.666667,0.843951,1.000000,0.500000
+Foi então que o pai teve conhecimento da paixão tão longo tempo incubada.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.420456,0.569307,115,intermediate,dyslexia_support,0.750000,0.650246,0.270523,0.111111
+"Dessa forma, eles podem carregar valiosas informações sobre seus distantes locais de origem.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.464468,0.594059,120,intermediate,dyslexia_support,0.533333,0.661045,0.595908,0.000000
+"O que foi, Frank?",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.317818,0.455446,92,intermediate,dyslexia_support,0.111111,0.844843,0.000000,1.000000
+"Há aqui um repertório de pequenas coisas infinitas, que não pode entrar em um simples conto nem ainda em longo romance; não teria graça escrito.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.472497,0.638614,129,intermediate,dyslexia_support,0.857143,0.618914,0.355880,0.055556
+"Uma vez respirados, disse eu ao Jacó que ele acabava de mentir quatro vezes, em menos de duas horas: a primeira, negando-se, a segunda, alegrando-se com a presença do importuno; a terceira, dizendo que ia sair; a quarta, acrescentando que com a mulher.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.473888,0.643564,130,intermediate,dyslexia_support,0.350000,0.714448,0.600751,0.285714
+Queijo Pepper Jack.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.519380,0.712871,144,complex,dyslexia_support,1.000000,0.860464,0.000000,0.666667
+As flores e as árvores de folhas largas ainda não surgiram.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.274939,0.371287,75,intermediate,dyslexia_support,0.583333,0.661099,0.084573,0.000000
+Francisca era sincera.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.704799,0.935644,189,complex,dyslexia_support,0.666667,0.855586,0.798100,0.500000
+"E agora, espírito?",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.583713,0.826733,167,complex,dyslexia_support,0.666667,0.644732,0.798100,0.000000
+Onde iam os sonhos de há poucos dias?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.223904,0.207921,42,simple,dyslexia_support,0.555556,0.572375,0.000000,0.000000
+"Valério tinha algumas qualidades de estilo, posto não tivesse estilo feito, nem podia tê-lo, que só o trabalho e a meditação podem provar as prendas literárias.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.573086,0.787129,159,complex,dyslexia_support,0.750000,0.664643,0.565165,0.277778
+Está claro que anda com um mau elemento.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.196822,0.168317,34,simple,dyslexia_support,0.333333,0.674821,0.073350,0.000000
+É a câmera que a prima Dot nos deu.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.257455,0.306931,62,intermediate,dyslexia_support,0.266667,0.774549,0.000000,0.500000
+A evacuação já está encaminhada.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.669343,0.920792,186,complex,dyslexia_support,0.500000,0.812097,0.762000,0.666667
+Estou me saindo bem.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.159201,0.084158,17,simple,dyslexia_support,0.333333,0.592014,0.000000,0.000000
+Devem estar relacionadas.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.766990,0.960396,194,complex,dyslexia_support,0.666667,0.669903,1.000000,0.500000
+Pare o relógio!,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.478615,0.658416,133,intermediate,dyslexia_support,0.666667,0.849747,0.234100,0.500000
+-Qual é o problema?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.280184,0.386139,78,intermediate,dyslexia_support,0.333333,0.801839,0.000000,0.500000
+Mas se colocarmos no lugar certo...,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.212172,0.188119,38,simple,dyslexia_support,0.333333,0.627521,0.123550,0.000000
+"Despeitado interrogou Fernanda, mas esta não só não o iluminou na dúvida, senão que o desconcertou com uma apóstrofe de simulada indignação.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.559973,0.757426,153,complex,dyslexia_support,0.400000,0.769021,0.657677,0.500000
+"Aya, escaneie aquela nave.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.860706,0.995050,201,complex,dyslexia_support,1.000000,0.938056,0.667250,1.000000
+"Não havendo terceiro, e não se podendo prolongar a situação, por que é que vocês não combinam alguma coisa?",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.274016,0.356436,72,intermediate,dyslexia_support,0.370370,0.577367,0.262921,0.000000
+Você está bebendo de novo?,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.233913,0.242574,49,simple,dyslexia_support,0.222222,0.654862,0.254400,0.000000
+"A diferença é que não é o mesmo, porém outro, não digo superior, mas igual ao primeiro.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.195304,0.158416,32,simple,dyslexia_support,0.296296,0.554642,0.127376,0.000000
+"Porfírio sentiu uma coisa no coração, um palpite, vacilou, andou, recuou e acabou comprando.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.575716,0.801980,162,complex,dyslexia_support,0.833333,0.749020,0.527036,0.200000
+Sorte sua que sou um excelente atirador!,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.329497,0.460396,93,intermediate,dyslexia_support,0.250000,0.779507,0.274700,0.333333
+Eu sou um dinossauro agora?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.242492,0.257426,52,simple,dyslexia_support,0.222222,0.740657,0.254400,0.000000
+Fortunata pediu auxílio.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.847533,0.990099,200,complex,dyslexia_support,1.000000,0.808667,1.000000,0.333333
+Para a batalha para salvar a galáxia.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.263488,0.331683,67,intermediate,dyslexia_support,0.250000,0.786079,0.274700,0.000000
+"Sopa de algas, aqui vamos nós.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.176473,0.133663,27,simple,dyslexia_support,0.333333,0.764730,0.000000,0.000000
+"Era longa, banal, mas amiga; acabava perguntando quando esperavam descer do céu.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.611437,0.851485,172,complex,dyslexia_support,1.000000,0.684571,0.607450,0.000000
+— Por quê se não vai deitar?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.111939,0.019802,4,simple,dyslexia_support,0.166667,0.619391,0.000000,0.000000
+Por que está falando com ela?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.078954,0.004950,1,simple,dyslexia_support,0.066667,0.589543,0.000000,0.000000
+"Aonde você vai, Marge?",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.456902,0.579208,117,intermediate,dyslexia_support,1.000000,0.771354,0.032750,0.333333
+O doutor fez mil vezes esta pergunta a si mesmo sem achar resposta possível.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.287640,0.405941,82,intermediate,dyslexia_support,0.533333,0.618545,0.164464,0.000000
+"Jogava-se o solo a grãos de milho, que é para os jogadores de profissão, o mesmo que, para os bêbados, beber água simples.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.274300,0.361386,73,intermediate,dyslexia_support,0.256410,0.761021,0.253187,0.100000
+"Nada há pior que a gente vadia, — ou aposentada, que é a mesma coisa; o tempo cresce e sobra, e se a pessoa pega a escrever, não há papel que baste.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.264550,0.336634,68,intermediate,dyslexia_support,0.404762,0.659463,0.163526,0.058824
+"Não tinha decerto o rapaz com que lhe satisfazer todas as vaidades e necessidades; ela incumbia-se de abrir outras verbas no orçamento da receita, mediante um bem combinado sistema de impostos.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.466035,0.608911,123,intermediate,dyslexia_support,0.355556,0.708837,0.627461,0.187500
+Por que não faria ele uma só que fosse daquelas páginas imortais?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.258122,0.311881,63,intermediate,dyslexia_support,0.277778,0.610086,0.184450,0.200000
+Os ombros proporcionais e bonitos.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.463713,0.584158,118,intermediate,dyslexia_support,0.500000,0.776059,0.423600,0.333333
+Eu pensei muito no assunto.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.243867,0.267327,54,simple,dyslexia_support,0.500000,0.597872,0.085200,0.000000
+Osório preparou-se e embarcou para o Recife.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.625113,0.881188,178,complex,dyslexia_support,0.444444,0.868715,0.637271,0.750000
+"— Sim, o tio era prudente.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.226028,0.212871,43,simple,dyslexia_support,0.500000,0.760277,0.000000,0.000000
+"Guiomar chegou daí a pouco e achou-os na ""saleta de trabalho"", eufemismo elegante, que queria dizer literalmente — saleta de conversação entremeada de crochet.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.642619,0.886139,179,complex,dyslexia_support,0.518519,0.806611,0.694578,0.642857
+Voce vai me salvar?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.108009,0.009901,2,simple,dyslexia_support,0.111111,0.746757,0.000000,0.000000
+O cão nasceu no sexto dia.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.268785,0.341584,69,intermediate,dyslexia_support,0.666667,0.687853,0.000000,0.000000
+"Não suponhas que está rezando, embora tenha ali um oratório e um crucifixo.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.463800,0.589109,119,intermediate,dyslexia_support,0.388889,0.751173,0.465754,0.428571
+Quer que a Hilary descubra que foi concebida num show do Sly Stone?,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.315206,0.450495,91,intermediate,dyslexia_support,0.388889,0.842538,0.000000,0.571429
+E um arco azul.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.177305,0.143564,29,simple,dyslexia_support,0.333333,0.773049,0.000000,0.000000
+Mas logo: — Não!,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.165191,0.108911,22,simple,dyslexia_support,0.333333,0.651911,0.000000,0.000000
+"Se estiverem aí, deixaremos que sofram com a espera.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.400060,0.559406,113,intermediate,dyslexia_support,0.416667,0.770604,0.295000,0.400000
+"Zack, sua vida já é assim.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.399911,0.554455,112,intermediate,dyslexia_support,1.000000,0.599110,0.000000,0.200000
+"Alguns, talvez, mas esta já foi uma cidade linda.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.184861,0.148515,30,simple,dyslexia_support,0.266667,0.620609,0.107000,0.000000
+No mínimo foi tirar água do joelho.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.213721,0.193069,39,simple,dyslexia_support,0.444444,0.671935,0.032986,0.000000
+"Ei, ainda quer pilotar?",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.445743,0.574257,116,intermediate,dyslexia_support,1.000000,0.659760,0.032750,0.333333
+Pensou que poderia se esconder de mim para sempre.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.241832,0.252475,51,simple,dyslexia_support,0.266667,0.690324,0.107000,0.250000
+— Viste-a bem?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.244685,0.272277,55,simple,dyslexia_support,0.333333,0.551053,0.223950,0.000000
+Deve estar feliz por saber que ele funciona. olha a beleza do mundo da ciência.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.253051,0.287129,58,simple,dyslexia_support,0.380952,0.640852,0.186700,0.000000
+Eu quero lhes ensinar uma lição.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.218423,0.198020,40,simple,dyslexia_support,0.333333,0.690028,0.123550,0.000000
+Ele era um homem forte!,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.163917,0.103960,21,simple,dyslexia_support,0.222222,0.631699,0.085200,0.000000
+— Já serão horas?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.256690,0.297030,60,simple,dyslexia_support,0.666667,0.566902,0.000000,0.000000
+Até ficar entediado.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.754370,0.950495,192,complex,dyslexia_support,1.000000,0.684630,0.798100,0.333333
+Jorge compreendeu que a prima não havia de referir ao médico o que se passara entre ambos.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.274673,0.366337,74,intermediate,dyslexia_support,0.296296,0.649277,0.177141,0.250000
+"Eu estava errada sobre você, gato.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.290744,0.425743,86,intermediate,dyslexia_support,0.166667,0.785237,0.405550,0.000000
+"— Olhe, disse ela; disse-lhe uma vez que podíamos ser bons amigos.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.341383,0.475248,96,intermediate,dyslexia_support,0.500000,0.626931,0.238391,0.166667
+Você irá trazer o Destruidor de volta dos mortos!,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.247117,0.277228,56,simple,dyslexia_support,0.266667,0.743174,0.107000,0.250000
+"— Deixemos em paz a Escritura, interrompeu o carmelita.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.612495,0.856436,173,complex,dyslexia_support,0.555556,0.849880,0.602100,0.600000
+Você curou o meu câncer.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.143919,0.064356,13,simple,dyslexia_support,0.222222,0.772524,0.000000,0.000000
+— Fui sempre assim; é meu modo.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.160078,0.089109,18,simple,dyslexia_support,0.333333,0.600785,0.000000,0.000000
+"Entre espécies cultivadas e selvagens, são quase mil tipos de banana espalhadas pelo mundo, todas identificadas pelo nome científico Musa.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.574444,0.797030,161,complex,dyslexia_support,0.571429,0.714085,0.787350,0.083333
+"Não, você não está Lewis Eu vou mais rápido Tem certeza que é uma boa...",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.196266,0.163366,33,simple,dyslexia_support,0.380952,0.569799,0.000000,0.125000
+"Pesadelo achou um jeito de vir para a Terra, e desencadeou um poderoso encantamento... que colocou a todos em um sono eterno.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.395721,0.544554,110,intermediate,dyslexia_support,0.333333,0.731959,0.465405,0.181818
+O doutor saía de manhã e voltava à tarde para casa.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.228685,0.232673,47,simple,dyslexia_support,0.400000,0.722859,0.007664,0.166667
+Venha comigo sem resistir senão...,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.466760,0.613861,124,intermediate,dyslexia_support,0.500000,0.806538,0.423600,0.333333
+Cha-ka cavar.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.484468,0.663366,134,intermediate,dyslexia_support,0.666667,0.948878,0.223950,0.500000
+Guiomar manifestara então o desejo de ser professora.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.562208,0.762376,154,complex,dyslexia_support,0.555556,0.747011,0.602100,0.400000
+"O poder de Inferno, é sinistro.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.354219,0.490099,99,intermediate,dyslexia_support,0.333333,0.714658,0.123550,0.666667
+Meu muco não soltará tão facilmente.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.516199,0.707921,143,complex,dyslexia_support,1.000000,0.703793,0.264550,0.200000
+O que eu quero dizer não é que esteja agora mais velho do que quando comecei o livro.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.203361,0.183168,37,simple,dyslexia_support,0.416667,0.554209,0.057350,0.000000
+Vocês se superestimam.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.663694,0.900990,182,complex,dyslexia_support,0.166667,0.944543,0.798100,1.000000
+"Vamos indo, Capitão Yates, o que você está esperando?",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.358487,0.500000,101,intermediate,dyslexia_support,0.266667,0.728871,0.389000,0.250000
+"Mas aqui entrou justamente o destino ou o acaso, o que ele chamava há pouco ""complexo das circunstâncias da vida"", definição realmente comprida e enfadonha.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.470245,0.628713,127,intermediate,dyslexia_support,0.500000,0.698078,0.592760,0.066667
+Ela cuidou de mim durante algum tempo.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.165644,0.113861,23,simple,dyslexia_support,0.133333,0.641070,0.153843,0.000000
+"Ok, Atlanta, vamos começar.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.558044,0.752475,152,complex,dyslexia_support,0.666667,0.757437,0.455750,0.500000
+Nem me atrevo a descrevê-lo.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.470548,0.633663,128,intermediate,dyslexia_support,0.500000,0.854546,0.254400,0.666667
+Posso chamar você de Alice também?,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.475768,0.648515,131,intermediate,dyslexia_support,0.666667,0.699482,0.264550,0.500000
+"Talvez a melhor forma de dizer como me sinto em relação ao meu pai, é através de uma música que alguém inventou, e que, contratei gente à cantar.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.290992,0.430693,87,intermediate,dyslexia_support,0.333333,0.639661,0.246136,0.142857
+"Bom trabalho, classe.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.356457,0.495050,100,intermediate,dyslexia_support,0.666667,0.628168,0.234100,0.000000
+Eu estava no meio de uma história...,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.113005,0.034653,7,simple,dyslexia_support,0.133333,0.598104,0.032986,0.000000
+"Eu tenho guardado isso por tanto tempo, que é bom ter alguém com quem compartilhar esse segredo.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.221570,0.202970,41,simple,dyslexia_support,0.181818,0.628350,0.177141,0.166667
+"Rui ficara sempre com um grande pendor às mulheres, o que era naturalmente um corretivo da imortalidade, porquanto ser imortal e aborrecer as mulheres seria estar no pior de todos os infernos deste mundo e do outro.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.470042,0.623762,126,intermediate,dyslexia_support,0.253968,0.746719,0.579200,0.437500
+"Então, quem é responsável por esse absurdo?",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.252373,0.282178,57,simple,dyslexia_support,0.250000,0.674931,0.274700,0.000000
+"Ei, todos, é hora do casamento.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.288696,0.415842,84,intermediate,dyslexia_support,0.333333,0.726090,0.123550,0.333333
+Sua defesa é fraca!,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.284338,0.396040,80,intermediate,dyslexia_support,0.333333,0.712381,0.032750,0.500000
+"Além de existir uma imensa variedade de orquídeas na natureza, cerca de 30 mil espécies, existem milhares de híbridos (cruzamentos feitos pelo homem), explica Maria Marta.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.651378,0.891089,180,complex,dyslexia_support,0.809524,0.702141,0.728120,0.235294
+O luxo do casal temperava a pobreza da oração; era uma espécie de homenagem ao finado.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.392111,0.534653,108,intermediate,dyslexia_support,0.333333,0.783905,0.471800,0.125000
+Com um picles no topo.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.287804,0.410891,83,intermediate,dyslexia_support,0.333333,0.878037,0.000000,0.500000
+Eu sou o herói.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.110319,0.014851,3,simple,dyslexia_support,0.111111,0.769855,0.000000,0.000000
+"O pai nascera com o amor do enigmático, do arriscado e do obscuro; morreu quando aparelhava uma expedição para ir à Bahia descobrir a ""cidade abandonada"".",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.554106,0.742574,150,complex,dyslexia_support,0.454545,0.726301,0.662781,0.400000
+E sabe o que Erli e sua equipe estão estudando?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.243001,0.262376,53,simple,dyslexia_support,0.222222,0.719539,0.135950,0.250000
+"Seixas não se deu por achado, a primeira vez que esteve com Madureira; nem perdeu com isso.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.254192,0.292079,59,simple,dyslexia_support,0.296296,0.643523,0.127376,0.250000
+"Falcão ouvia deslumbrado, e pedia mais.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.599634,0.841584,170,complex,dyslexia_support,1.000000,0.738142,0.264550,0.600000
+Não é quente?,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.258986,0.316832,64,intermediate,dyslexia_support,0.666667,0.589861,0.000000,0.000000
+Você sempre esteve ao meu lado.,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.159186,0.079208,16,simple,dyslexia_support,0.166667,0.597658,0.123550,0.000000
+"Depois, visitamos uma parte daquele lugar infinito.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.667377,0.915842,185,complex,dyslexia_support,0.833333,0.657825,0.878986,0.000000
+"Será muito diferente - e não vai ser coberta de gelo, terá árvores e vegetação, e todos os animais que vivem em um habitat assim Aves, no entanto, que vamos encontrar na Antártida, no futuro, terão evoluído enquanto a Antártica era mais ao sul.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.476402,0.653465,132,intermediate,dyslexia_support,0.349206,0.689245,0.620426,0.272727
+"Eu me entretenho, Senhor.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.381345,0.529703,107,intermediate,dyslexia_support,0.333333,0.836453,0.244250,0.500000
+Toledo sentiu-se alvoroçado com a revelação.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.828886,0.985149,199,complex,dyslexia_support,0.666667,0.910659,0.969550,0.750000
+Minutos depois: — Lembra-me agora que a senhora podia estar casada.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.583478,0.821782,166,complex,dyslexia_support,0.777778,0.694214,0.558950,0.285714
+Se fizer algo contra meu planeta...,simple_dataset,tsv,simple_dataset.tsv,simple,train,0.275391,0.376238,76,intermediate,dyslexia_support,0.166667,0.759709,0.123550,0.500000
+Estaremos fora daqui antes que fique mais baixo.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.508774,0.688119,139,intermediate,dyslexia_support,1.000000,0.615005,0.284850,0.166667
+"Seremos dois ao pé dela, em vez de uma só pessoa.",simple_dataset,tsv,simple_dataset.tsv,simple,train,0.125527,0.054455,11,simple,dyslexia_support,0.222222,0.588605,0.000000,0.000000
+Algum leitor grave achará pueril esta circunstância dos olhos verdes e esta controvérsia sobre a qualidade provável deles.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.487455,0.668317,135,intermediate,dyslexia_support,0.416667,0.739148,0.621350,0.200000
+Neste momento seu coração está calmo.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.331827,0.470297,95,intermediate,dyslexia_support,0.333333,0.696066,0.405550,0.000000
+Coutinho fez um gesto afirmativo.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.662192,0.896040,181,complex,dyslexia_support,1.000000,0.750723,0.592800,0.250000
+"O único rumor eram os últimos guinchos do rato, aliás frouxíssimos; as pernas mal se lhe moviam e desordenadamente.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.503255,0.678218,137,intermediate,dyslexia_support,0.458333,0.802533,0.441026,0.545455
+Treino secreto do primeiro ano.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.535068,0.732673,148,complex,dyslexia_support,1.000000,0.656279,0.423600,0.000000
+"De repente, como se lhe surdisse uma cobra, recuou aterrada.",complex_dataset,tsv,complex_dataset.tsv,complex,train,0.464775,0.599010,121,intermediate,dyslexia_support,0.333333,0.888750,0.389750,0.600000
+nas estradas escusas.,complex_dataset,tsv,complex_dataset.tsv,complex,train,0.590754,0.831683,168,complex,dyslexia_support,0.666667,0.843144,0.516100,0.500000
+"Creio que mais, porque eu o adoro!",simple_dataset,tsv,simple_dataset.tsv,simple,validation,0.139157,0.059406,12,simple,dyslexia_support,0.250000,0.641572,0.000000,0.000000
+Talvez aqui o tempo não seja igual ao tempo real.,simple_dataset,tsv,simple_dataset.tsv,simple,validation,0.293119,0.440594,89,intermediate,dyslexia_support,0.777778,0.597856,0.000000,0.000000
+"Onde ele vê adversários de lendas, eu vejo icebergues a serem esmagados.",complex_dataset,tsv,complex_dataset.tsv,complex,validation,0.523039,0.727723,147,complex,dyslexia_support,0.466667,0.821736,0.466450,0.571429
+"Por favor, mais do que 6, Por que deve suportar a dor?",complex_dataset,tsv,complex_dataset.tsv,complex,validation,0.146801,0.069307,14,simple,dyslexia_support,0.277778,0.634673,0.000000,0.000000
+"— Estive-a ouvindo de confissão, respondeu Melchior.",complex_dataset,tsv,complex_dataset.tsv,complex,validation,0.760802,0.955446,193,complex,dyslexia_support,1.000000,0.793816,0.828550,0.250000
+"Iaiá ouvia e calava-se; emendava-se num dia, para reincidir toda a semana.",complex_dataset,tsv,complex_dataset.tsv,complex,validation,0.554006,0.737624,149,complex,dyslexia_support,0.466667,0.845691,0.466450,0.714286
+"Agora, agite essa latinha.",complex_dataset,tsv,complex_dataset.tsv,complex,validation,0.796100,0.980198,198,complex,dyslexia_support,1.000000,0.779332,0.878750,0.333333
+"Clint, se Fury está mesmo desaparecido... então algo terrível aconteceu.",simple_dataset,tsv,simple_dataset.tsv,simple,validation,0.622418,0.866337,175,complex,dyslexia_support,0.777778,0.745218,0.643550,0.285714
+"No meio de tudo, os filhos eram a melhor das compensações.",simple_dataset,tsv,simple_dataset.tsv,simple,validation,0.124217,0.049505,10,simple,dyslexia_support,0.190476,0.640089,0.007664,0.000000
+"— Continua, meu Virgílio.",complex_dataset,tsv,complex_dataset.tsv,complex,validation,0.696705,0.925743,187,complex,dyslexia_support,0.666667,0.902650,0.516100,1.000000
+Está tentando carregar meu fazedor de chá?,simple_dataset,tsv,simple_dataset.tsv,simple,validation,0.370790,0.519802,105,intermediate,dyslexia_support,0.444444,0.775770,0.274700,0.250000
+"respondeu ela; certamente que sim; gosto do senhor; além disso, meu pai quer, e quando um anjo quer...",simple_dataset,tsv,simple_dataset.tsv,simple,validation,0.262862,0.326733,66,intermediate,dyslexia_support,0.523810,0.639791,0.104350,0.000000
+"Meu pai recomendou-me a todos, começando pelo capitão do navio, que aliás tinha muito que cuidar de si, porque, além do mais, levava a mulher tísica em último grau.",complex_dataset,tsv,complex_dataset.tsv,complex,validation,0.380304,0.524752,106,intermediate,dyslexia_support,0.410256,0.672031,0.381310,0.187500
+com o uso e o ignorante é que é douto.,simple_dataset,tsv,simple_dataset.tsv,simple,validation,0.186296,0.153465,31,simple,dyslexia_support,0.222222,0.696293,0.000000,0.250000
+Por que voltou?,simple_dataset,tsv,simple_dataset.tsv,simple,validation,0.112562,0.029703,6,simple,dyslexia_support,0.166667,0.625616,0.000000,0.000000
+"Estava, portanto, D.",complex_dataset,tsv,complex_dataset.tsv,complex,validation,0.556440,0.747525,151,complex,dyslexia_support,0.166667,1.000000,0.516100,1.000000
+"CAPÍTULO XIV A LIÇÃO DO DISCÍPULO — Fique, fique, conselheiro, disse Santos apertando a mão ao diplomata.",complex_dataset,tsv,complex_dataset.tsv,complex,validation,0.705204,0.940594,190,complex,dyslexia_support,1.000000,0.741840,0.577550,0.500000
+Deu os sinais de Viana e eram os mesmos de um sujeito que lá fora cobrar um quarto.,simple_dataset,tsv,simple_dataset.tsv,simple,validation,0.200880,0.173267,35,simple,dyslexia_support,0.266667,0.708803,0.000000,0.250000
+Assistiu às primeiras cenas ansiosa.,complex_dataset,tsv,complex_dataset.tsv,complex,validation,0.663714,0.905941,183,complex,dyslexia_support,1.000000,0.765938,0.592800,0.250000
+Como vai o padre?,simple_dataset,tsv,simple_dataset.tsv,simple,validation,0.160890,0.094059,19,simple,dyslexia_support,0.333333,0.608905,0.000000,0.000000
+Circunstância particular: José Borges não lhe pagava nunca.,complex_dataset,tsv,complex_dataset.tsv,complex,test,0.664664,0.910891,184,complex,dyslexia_support,1.000000,0.666812,0.602100,0.285714
+"Não lhe pediu nada, deixou-se estar pálida, inquieta, a olhar para o chão, sem ousar encará-lo.",complex_dataset,tsv,complex_dataset.tsv,complex,test,0.399501,0.549505,111,intermediate,dyslexia_support,0.428571,0.789930,0.313175,0.333333
+"Ora, o costume de Aires era o oposto dessa contradição benigna.",complex_dataset,tsv,complex_dataset.tsv,complex,test,0.521278,0.722772,146,complex,dyslexia_support,0.400000,0.802969,0.469118,0.666667
+Eu estava logo atrás dele.,simple_dataset,tsv,simple_dataset.tsv,simple,test,0.235564,0.247525,50,simple,dyslexia_support,0.222222,0.671371,0.254400,0.000000
+Devíamos voltar a Longstead.,complex_dataset,tsv,complex_dataset.tsv,complex,test,0.617929,0.861386,174,complex,dyslexia_support,1.000000,0.868953,0.244250,0.666667
+Você ficou com vergonha do que aconteceu ou só achou um jeito de se livrar de mim para sempre?,simple_dataset,tsv,simple_dataset.tsv,simple,test,0.171731,0.123762,25,simple,dyslexia_support,0.242424,0.650772,0.084816,0.000000
+Ainda não achei prostitutas.,complex_dataset,tsv,complex_dataset.tsv,complex,test,0.593581,0.836634,169,complex,dyslexia_support,1.000000,0.612805,0.455750,0.250000
+Isso que vale se ela lhe há de dever a felicidade mais tarde?,simple_dataset,tsv,simple_dataset.tsv,simple,test,0.176662,0.138614,28,simple,dyslexia_support,0.285714,0.608310,0.075292,0.000000
+"Com todos os segredos de Tony Stark, dos Vingadores e do mundo.",simple_dataset,tsv,simple_dataset.tsv,simple,test,0.272276,0.346535,70,intermediate,dyslexia_support,0.238095,0.808472,0.000000,0.600000
+O Aranha está no deque.,simple_dataset,tsv,simple_dataset.tsv,simple,test,0.291722,0.435644,88,intermediate,dyslexia_support,0.222222,0.909756,0.085200,0.500000
+Mesmo os pássaros cantam.,complex_dataset,tsv,complex_dataset.tsv,complex,test,0.466922,0.618812,125,intermediate,dyslexia_support,1.000000,0.692220,0.244250,0.000000
+"Se o carro andasse por si, a gente falava à vontade, e iria ao fim da Terra.",simple_dataset,tsv,simple_dataset.tsv,simple,test,0.162631,0.099010,20,simple,dyslexia_support,0.296296,0.626038,0.027847,0.000000
+E dá às boas vindas ao nosso novo membro!,simple_dataset,tsv,simple_dataset.tsv,simple,test,0.229560,0.237624,48,simple,dyslexia_support,0.416667,0.645600,0.000000,0.200000
+"Dissera ao marido que ia com uma família amiga à festa de Ísis, e foi assim que saiu de casa.",simple_dataset,tsv,simple_dataset.tsv,simple,test,0.227278,0.222772,45,simple,dyslexia_support,0.333333,0.630583,0.110550,0.100000
+Este é o Colby Krause.,simple_dataset,tsv,simple_dataset.tsv,simple,test,0.365164,0.509901,103,intermediate,dyslexia_support,0.222222,0.984975,0.000000,1.000000
+— Então foram eleitos deputados?,complex_dataset,tsv,complex_dataset.tsv,complex,test,0.788427,0.975248,197,complex,dyslexia_support,1.000000,0.702607,0.878750,0.333333
+É como se ele estivesse tentando ser um garoto novamente.,simple_dataset,tsv,simple_dataset.tsv,simple,test,0.348619,0.485149,98,intermediate,dyslexia_support,0.333333,0.588793,0.474350,0.000000
+"Ia a emendar-se, mas repetiu corajosamente: trabalho hercúleo.",complex_dataset,tsv,complex_dataset.tsv,complex,test,0.886417,1.000000,202,complex,dyslexia_support,1.000000,0.853434,0.919350,0.666667
+Concordou que não valsava mal.,complex_dataset,tsv,complex_dataset.tsv,complex,test,0.511651,0.698020,141,intermediate,dyslexia_support,1.000000,0.775706,0.085200,0.500000
+Depois lembrou a índole branda do povo.,complex_dataset,tsv,complex_dataset.tsv,complex,test,0.465620,0.603960,122,intermediate,dyslexia_support,0.833333,0.740829,0.153843,0.400000
+Não é incômodo algum.,simple_dataset,tsv,simple_dataset.tsv,simple,test,0.261977,0.321782,65,intermediate,dyslexia_support,0.333333,0.642772,0.244250,0.000000
+"Rubião vinha por ali abaixo, recordando o pobre diabo que enterrara, quando, na Rua de São Cristóvão, cruzou com outro coupé, que levava duas ordenanças atrás.",complex_dataset,tsv,complex_dataset.tsv,complex,test,0.508261,0.683168,138,intermediate,dyslexia_support,0.708333,0.746976,0.435012,0.235294
